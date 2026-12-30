@@ -24,11 +24,11 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jonathan Cornell | Executive, Investor, Advisor | Technology & Real Estate Strategy</title>
+    <title>Jonathan Cornell | Executive, Investor, Advisor | Applied AI, Technology & Real Estate Strategy</title>
     <meta name="description"
-        content="Strategic executive advisor specializing in enterprise technology partnerships ($3B+ revenue), real estate investment, AI strategy, and business transformation. 20+ years experience. Book a consultation today.">
+        content="Strategic executive advisor specializing in enterprise technology partnerships ($3B+ revenue), applied AI and AI agents, real estate investment, and business transformation. 20+ years experience. Book a consultation today.">
     <meta name="keywords"
-        content="executive advisor, technology partnerships, real estate investment, AI strategy, business transformation, strategic planning, aviation consulting, enterprise technology, NYC real estate">
+        content="executive advisor, technology partnerships, real estate investment, AI strategy, applied AI, AI agents, AI training, business transformation, strategic planning, aviation consulting, enterprise technology, NYC real estate">
     <meta name="author" content="Jonathan Cornell">
     <link rel="canonical" href="https://jonathancornell.com/">
 
@@ -37,7 +37,7 @@
     <meta property="og:url" content="https://jonathancornell.com/">
     <meta property="og:title" content="Jonathan Cornell | Executive, Investor, Advisor">
     <meta property="og:description"
-        content="Strategic executive advisor specializing in enterprise technology partnerships ($3B+ revenue), real estate investment, AI strategy, and business transformation.">
+        content="Strategic executive advisor specializing in enterprise technology partnerships ($3B+ revenue), applied AI and AI agents, real estate investment, and business transformation.">
     <meta property="og:image" content="https://jonathancornell.com/og-image.jpg">
 
     <!-- Twitter -->
@@ -45,7 +45,7 @@
     <meta property="twitter:url" content="https://jonathancornell.com/">
     <meta property="twitter:title" content="Jonathan Cornell | Executive, Investor, Advisor">
     <meta property="twitter:description"
-        content="Strategic executive advisor specializing in enterprise technology partnerships, real estate investment, AI strategy, and business transformation.">
+        content="Strategic executive advisor specializing in enterprise technology partnerships, applied AI and AI agents, real estate investment, and business transformation.">
     <meta property="twitter:image" content="https://jonathancornell.com/og-image.jpg">
 
     <!-- Fonts - Optimized loading -->
@@ -72,7 +72,7 @@
       "name": "Jonathan Cornell",
       "url": "https://jonathancornell.com/",
       "jobTitle": "Executive Advisor & Strategic Consultant",
-      "description": "Strategic executive advisor specializing in enterprise technology partnerships, real estate investment, AI strategy, and business transformation.",
+      "description": "Strategic executive advisor specializing in enterprise technology partnerships, applied AI, real estate investment, and business transformation.",
       "email": "jc@jonathancornell.com",
       "sameAs": [
         "https://www.linkedin.com/in/jonathancornell/"
@@ -81,6 +81,9 @@
         "Technology Partnerships",
         "Real Estate Investment",
         "AI Strategy",
+        "Applied AI",
+        "AI Agents",
+        "AI Training and Education",
         "Business Transformation",
         "Aviation Consulting",
         "Strategic Planning"
@@ -90,7 +93,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Executive Advisory Services",
-          "description": "Strategic advisory for executives, entrepreneurs, and investors including real estate advisory, aviation consulting, technology & AI strategy, and executive coaching."
+          "description": "Strategic advisory for executives, entrepreneurs, and investors including real estate advisory, aviation consulting, applied AI, technology strategy and partnerships, and executive coaching."
         }
       }
     }
@@ -361,7 +364,7 @@
         /* Expertise Section */
         .expertise-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: 40px;
         }
 
@@ -475,6 +478,38 @@
             position: absolute;
             left: 0;
             color: var(--color-accent-muted);
+        }
+
+        .service-item-wide {
+            grid-column: 1 / -1;
+        }
+
+        .service-item-wide ul {
+            columns: 2;
+            column-gap: 40px;
+        }
+
+        .service-item-wide li {
+            break-inside: avoid;
+        }
+
+        .fee-details {
+            margin-top: 16px;
+            color: var(--color-ink-light);
+            font-size: 0.875rem;
+        }
+
+        .fee-details summary {
+            cursor: pointer;
+            text-decoration: underline;
+        }
+
+        .fee-details p {
+            margin-top: 8px;
+        }
+
+        .fee-details a {
+            color: inherit;
         }
 
         /* Track Record */
@@ -651,6 +686,10 @@
                 grid-template-columns: 1fr;
             }
 
+            .service-item-wide ul {
+                columns: 1;
+            }
+
             .track-record {
                 grid-template-columns: repeat(2, 1fr);
             }
@@ -780,7 +819,7 @@
         <p class="hero-eyebrow">Executive · Investor · Advisor</p>
         <h1>Building partnerships that move billions.</h1>
         <p class="hero-subtitle">Strategic leader with over two decades of experience driving enterprise technology
-            partnerships, real estate investment portfolios, and executive advisory across multiple domains.</p>
+            partnerships, applied AI, real estate investment portfolios, and executive advisory.</p>
         <div class="hero-cta">
             <a href="#advisory" class="btn btn-primary">View Services</a>
             <a href="#schedule" class="btn btn-secondary" id="hero-schedule-btn">Schedule Consultation</a>
@@ -802,7 +841,8 @@
                     pilot's license, and managed multiple distressed real estate assets across the US. I believe the
                     best leaders understand operations at every level.</p>
                 <p>Today, I combine strategic thinking with hands-on experience to advise executives, entrepreneurs, and
-                    investors on technology strategy, real estate investments, and business transformation.</p>
+                    investors on technology strategy, real estate investments, and business transformation. I also build purpose-built AI
+                    agents on frontier models and train leaders and teams to use them.</p>
 
                 <div class="credentials">
                     <div class="credential">
@@ -857,6 +897,18 @@
                 <p>Applying proven methodologies to help organizations clarify strategy, align teams, and execute on
                     ambitious goals. Experienced facilitator of executive workshops and strategic planning.</p>
             </div>
+
+            <div class="expertise-card">
+                <svg class="expertise-icon" viewBox="0 0 48 48">
+                    <circle cx="12" cy="12" r="5" />
+                    <circle cx="36" cy="12" r="5" />
+                    <circle cx="24" cy="36" r="5" />
+                    <path d="M17 12h14M15 16l7 16M33 16l-7 16" />
+                </svg>
+                <h3>Applied AI</h3>
+                <p>Building purpose-built agents on frontier models for client workflows, with the education, training,
+                    and executive consulting to put them to work.</p>
+            </div>
         </div>
     </section>
 
@@ -897,7 +949,7 @@
                 <div class="service-item">
                     <h3>Real Estate Advisory</h3>
                     <p>Strategic guidance for investors and operators navigating complex real estate
-                        portfolios, partnerships, or investments</p>
+                        portfolios, partnerships, or investments.</p>
                     <ul>
                         <li>Multi-state investment property acquisition and operation strategy</li>
                         <li>Limited Partner and General Partner due diligence</li>
@@ -906,8 +958,8 @@
                     </ul>
                     <p style="font-size: 0.85rem; font-style: italic; margin-top: 16px; text-align: center;">These
                         consulting services do not include brokerage, transaction representation, or listing services.
-                        Clients seeking brokerage services should engage licensed a real estate firm separately from
-                        any consulting services</p>
+                        Clients seeking brokerage services should engage a licensed real estate firm separately from
+                        any consulting services.</p>
                 </div>
 
                 <div class="service-item">
@@ -923,14 +975,14 @@
                 </div>
 
                 <div class="service-item">
-                    <h3>Technology & AI Strategy</h3>
-                    <p>Helping organizations implement AI and modernize technology operations with practical,
+                    <h3>Technology Strategy & Partnerships</h3>
+                    <p>Helping organizations modernize technology operations and build alliances with practical,
                         business-focused approaches.</p>
                     <ul>
-                        <li>Enterprise AI strategy and implementation roadmaps</li>
-                        <li>Advanced AI prompt engineering for business applications</li>
-                        <li>AI integration into existing business operations</li>
-                        <li>Cloud architecture and strategic partnership strategy</li>
+                        <li>Cloud architecture strategy</li>
+                        <li>Strategic partnership strategy</li>
+                        <li>Technology alliance negotiation</li>
+                        <li>Technology operations modernization</li>
                     </ul>
                 </div>
 
@@ -941,7 +993,21 @@
                         <li>Aircraft acquisition advisory and due diligence</li>
                         <li>Ownership structure optimization and partnership agreements</li>
                         <li>Owner-operator best practices and cost management</li>
-                        <li>Airfcraft maintenance, restoration, and upgrade planning</li>
+                        <li>Aircraft maintenance, restoration, and upgrade planning</li>
+                    </ul>
+                </div>
+
+                <div class="service-item service-item-wide">
+                    <h3>Applied AI</h3>
+                    <p>Building applied AI for clients: purpose-built agents on frontier models, backed by the
+                        training and executive guidance to put them to work.</p>
+                    <ul>
+                        <li>Executive AI consulting, strategy, and implementation roadmaps</li>
+                        <li>Purpose-built AI agents designed around client workflows</li>
+                        <li>Frontier model optimization through prompt and context engineering, tool integration, and
+                            evaluation</li>
+                        <li>AI integration into existing business operations</li>
+                        <li>AI education and hands-on training for leaders and teams</li>
                     </ul>
                 </div>
             </div>
@@ -967,6 +1033,11 @@
                 <p class="schedule-note">
                     Choose from a complimentary 30-minute discovery call or a full 60-minute consultation
                 </p>
+                <details class="fee-details">
+                    <summary>View consultation fee</summary>
+                    <p>60-minute consultation: $400, due at booking. See the <a href="terms-of-service.html">Terms of
+                            Service</a>.</p>
+                </details>
             </div>
         </div>
     </section>
@@ -1024,7 +1095,11 @@
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
+                const href = this.getAttribute('href');
+                if (href === '#') {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+                const target = href === '#' ? null : document.querySelector(href);
                 if (target) {
                     target.scrollIntoView({
                         behavior: 'smooth',
@@ -1089,8 +1164,8 @@
 
         const sectionObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
-                // Check if section is at least 50% visible and hasn't been tracked yet
-                if (entry.isIntersecting && entry.intersectionRatio >= 0.5) {
+                // Fire when the section reaches the middle of the screen (works for sections taller than the screen)
+                if (entry.isIntersecting) {
                     const sectionId = entry.target.id;
 
                     // Only fire event once per section per page load
@@ -1107,7 +1182,7 @@
                 }
             });
         }, {
-            threshold: 0.5 // Trigger when 50% of the section is visible
+            rootMargin: '-50% 0px -50% 0px'
         });
 
         // Observe the key sections
